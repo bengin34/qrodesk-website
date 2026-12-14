@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Privacy Policy – Social Publisher</title>
     <link rel="canonical" href="https://qrodesk.com/social-publisher/privacy.html" />
-    <meta name="description" content="Privacy policy for Social Publisher, a private owner-only YouTube upload tool: youtube.upload scope only, token kept in the macOS Keychain, no sharing." />
+    <meta name="description" content="Privacy policy for Social Publisher, a private owner-only YouTube upload tool: youtube.upload + youtube.readonly scopes only, token kept in the macOS Keychain, no sharing." />
     <meta name="theme-color" content="#0a0f17" />
     <meta property="og:title" content="Privacy Policy – Social Publisher" />
-    <meta property="og:description" content="Privacy policy for Social Publisher, a private owner-only YouTube upload tool: youtube.upload scope only, token kept in the macOS Keychain, no sharing." />
+    <meta property="og:description" content="Privacy policy for Social Publisher, a private owner-only YouTube upload tool: youtube.upload + youtube.readonly scopes only, token kept in the macOS Keychain, no sharing." />
     <meta property="og:url" content="https://qrodesk.com/social-publisher/privacy.html" />
     <meta property="og:type" content="website" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -43,7 +43,7 @@
         <p>Social Publisher is an internal, owner-only tool that the developer runs on his own computer. It uploads short marketing videos (YouTube Shorts) for his own apps (mamio, VoyageLog, Pull Up Master, SnowStreak, WorkDeutsch) to YouTube channels he owns. It is not offered to the public and has no other users.</p>
 
         <h2>Data accessed</h2>
-        <p>The only OAuth scope requested is <code>https://www.googleapis.com/auth/youtube.upload</code>. It is used solely to upload the owner's own videos to the owner's own channels. The tool does not read, collect, store or share any other person's data.</p>
+        <p>The only OAuth scopes requested are <code>https://www.googleapis.com/auth/youtube.upload</code>, used solely to upload the owner's own videos to the owner's own channels, and <code>https://www.googleapis.com/auth/youtube.readonly</code>, used once at sign-in to read the selected channel's name and ID so the owner can confirm the right channel was chosen; nothing else is read. The tool does not read, collect, store or share any other person's data.</p>
 
         <h2>Data stored</h2>
         <p>The only data stored is the OAuth refresh token, kept locally in the macOS Keychain on the developer's computer. There is no server, no analytics and no sharing with third parties.</p>
